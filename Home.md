@@ -6,25 +6,25 @@ In this wiki you can find explanations of my changes to the original pygta proje
 
 [1. collect_data.py](https://github.com/Phillyclause89/pygta5/wiki/1.-collect_data.py#overview)
 
-data_reader
+data_reader - TK
 
-data_viewer
+data_viewer - TK
 
-historical_data
+historical_data - TK
 
-historical_data_2
+historical_data_2 - TK
 
-data_editor
+data_editor - TK
 
-balance_data
+balance_data - TK
 
-2_train_model
+2_train_model - TK
 
-2_train_hist_model and 2_train_hist_2_model
+2_train_hist_model and 2_train_hist_2_model - TK
 
-3. test_model
+3. test_model - TK
 
-3_test_hist_model and 3_test_hist_2_model
+3_test_hist_model and 3_test_hist_2_model - TK
 
 
 
