@@ -1,6 +1,6 @@
 # Welcome to the pygta5 wiki!
 
-In this wiki you can find explanations of my changes to the original pygta project by Sendex. For more, better explained information about code sourced from Sendex please go to his repository/website/youtube channel, which are linked to in the main README.
+In this wiki you can find explanations of my changes to the original pygta5 project by Sendex. For more, better explained information about code sourced from Sendex please go to his repository/website/youtube channel, which are linked to in the main README.
 
 # Table Of Contents:
 
