@@ -6,7 +6,7 @@ In this wiki you can find explanations of my changes to the original pygta5 proj
 
 [1. collect_data.py](https://github.com/Phillyclause89/pygta5/wiki/1.-collect_data.py#overview)
 
-data_reader - TK
+[data_reader.py](https://github.com/Phillyclause89/Skittles-AI/wiki/data_reader.py#overview) - TK
 
 data_viewer - TK
 
