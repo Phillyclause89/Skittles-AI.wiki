@@ -4,7 +4,7 @@ In this wiki you can find explanations of my changes to the original pygta proje
 
 # Table Of Contents:
 
-1. collect_data
+[1. collect_data.py](https://github.com/Phillyclause89/pygta5/wiki/1.-collect_data.py#overview)
 
 data_reader
 
